@@ -258,9 +258,20 @@ function getTomorrowStart() {
 }
 
 function parseFutureRescheduleDate(value) {
+	if (typeof value === 'string') {
+		const match = value.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+		if (match) {
+			const year = Number(match[1]);
+			const month = Number(match[2]) - 1;
+			const day = Number(match[3]);
+			const date = new Date(year, month, day);
+			return Number.isNaN(date.getTime()) ? null : date;
+		}
+	}
+
 	const date = new Date(value);
 	if (Number.isNaN(date.getTime())) return null;
-	return date;
+	return new Date(date.getFullYear(), date.getMonth(), date.getDate());
 }
 
 async function resolveDriverId(req) {

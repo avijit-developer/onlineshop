@@ -1,0 +1,1731 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Anisha Garden | Premium Residences</title>
+
+  <meta name="description" content="Anisha Garden premium residential project with amenities, floor plans, gallery, booking enquiry, developer information and contact details.">
+
+  <meta name="theme-color" content="#244f2a">
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" rel="stylesheet">
+
+  <link href="css/style.css" rel="stylesheet">
+
+  <style>
+
+    .hero-simple-slider,
+
+    .hero-simple-track,
+
+    .hero-simple-slide {
+
+      width: 100%;
+
+      height: 92vh;
+
+      min-height: 620px;
+
+    }
+
+
+
+    .hero-simple-slider {
+
+      position: relative;
+
+      overflow: hidden;
+
+      background: transparent;
+
+    }
+
+
+
+    .hero-simple-track,
+
+    .hero-simple-slide,
+
+    .hero-simple-slider .hero-visual {
+
+      position: absolute !important;
+
+      inset: 0 !important;
+
+      width: 100%;
+
+      height: 100%;
+
+    }
+
+
+
+    .hero-simple-slide {
+
+      overflow: hidden;
+
+      z-index: 1;
+
+      opacity: 0 !important;
+
+      visibility: visible !important;
+
+      transform: none !important;
+
+      pointer-events: none;
+
+      transition: opacity 900ms ease-in-out;
+
+    }
+
+
+
+    .hero-simple-slide.is-active {
+
+      z-index: 2;
+
+      opacity: 1 !important;
+
+      pointer-events: auto;
+
+    }
+
+
+
+    .hero-simple-slider .hero-visual img {
+
+      display: block !important;
+
+      width: 100%;
+
+      height: 100%;
+
+      object-fit: cover;
+
+      object-position: center;
+
+      opacity: 1 !important;
+
+      visibility: visible !important;
+
+      transform: scale(1.08);
+
+    }
+
+
+
+    .hero-simple-slide.is-active .hero-visual img {
+
+      animation: heroImageZoom 8s linear forwards;
+
+    }
+
+
+
+    @keyframes heroImageZoom {
+
+      from {
+
+        transform: scale(1.08);
+
+      }
+
+
+
+      to {
+
+        transform: scale(1.18);
+
+      }
+
+    }
+
+
+
+    .hero-simple-pagination {
+
+      position: absolute;
+
+      left: 0;
+
+      right: 0;
+
+      bottom: 34px;
+
+      z-index: 4;
+
+      display: flex;
+
+      justify-content: center;
+
+      gap: 10px;
+
+    }
+
+
+
+    .hero-simple-dot {
+
+      width: 28px;
+
+      height: 4px;
+
+      border: 0;
+
+      border-radius: 99px;
+
+      background: rgba(255, 255, 255, .72);
+
+      padding: 0;
+
+    }
+
+
+
+    .hero-simple-dot.is-active {
+
+      width: 44px;
+
+      background: var(--brand-leaf);
+
+    }
+
+
+
+    @media (max-width: 991px) {
+
+      .hero-simple-slider,
+
+      .hero-simple-track,
+
+      .hero-simple-slide {
+
+        height: auto;
+
+        min-height: 820px;
+
+      }
+
+    }
+
+
+
+    @media (max-width: 575px) {
+
+      .hero-simple-slider,
+
+      .hero-simple-track,
+
+      .hero-simple-slide {
+
+        height: 760px;
+
+        min-height: 760px;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#overview">Skip to content</a>
+
+  <nav class="navbar navbar-expand-xl sticky-top" aria-label="Primary navigation">
+
+    <div class="container">
+
+      <a class="navbar-brand" href="#home" aria-label="Anisha Garden home">
+
+        <img src="images/logo.png" alt="Anisha Garden logo">
+
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+      <div class="collapse navbar-collapse" id="siteNav">
+
+        <ul class="navbar-nav site-nav-list ms-auto align-items-xl-center gap-xl-1">
+
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="#overview">Overview</a></li>
+
+		 <!-- <li class="nav-item"><a class="nav-link" href="#highlights">Highlights</a></li>-->
+
+          <li class="nav-item"><a class="nav-link" href="#amenities">Amenities</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="#location">Location Map</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="#floor-plan">Floor Plan</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="#specification">Specification</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+          <li class="nav-item nav-phone-item">
+
+            <a class="nav-link nav-phone" href="tel:+91 8134038492" aria-label="Call Anisha Garden sales">
+
+              <i class="bi bi-telephone-fill"></i>
+
+            </a>
+
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+
+
+  <a class="floating-enquiry-tab" href="#enquiryModal" data-bs-toggle="modal" data-bs-target="#enquiryModal" aria-label="Open booking enquiry form">
+
+    <i class="bi bi-chat-left-text-fill" aria-hidden="true"></i>
+
+    <span>Enquiry</span>
+
+  </a>
+
+
+
+  <header id="home" class="hero">
+
+    <div class="hero-simple-slider" aria-label="Anisha Garden hero image slider">
+
+      <div class="hero-simple-track">
+
+        <div class="hero-simple-slide is-active">
+
+          <div class="hero-visual">
+
+            <img src="images/banner-3.webp" alt="Anisha Garden right side elevation view">
+
+          </div>
+
+        </div>
+
+        <div class="hero-simple-slide">
+
+          <div class="hero-visual">
+
+            <img src="images/banner-2.webp" alt="Anisha Garden back side elevation view">
+
+          </div>
+
+        </div>
+
+       <div class="hero-simple-slide">
+
+          <div class="hero-visual">
+
+            <img src="images/banner-4.webp" alt="Anisha Garden bird's eye view">
+
+          </div>
+
+        </div> 
+
+      </div>
+
+      <div class="hero-simple-pagination" aria-label="Hero slider pagination"></div>
+
+      <button class="main-slider__swiper-button main-slider__swiper-button-prev" type="button" aria-label="Previous hero slide">
+
+        <i class="bi bi-chevron-left" aria-hidden="true"></i>
+
+      </button>
+
+      <button class="main-slider__swiper-button main-slider__swiper-button-next" type="button" aria-label="Next hero slide">
+
+        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+
+      </button>
+
+    </div>
+
+    <div class="hero-content">
+
+      <div class="container hero-content-box">
+
+        <div class="wow animate__animated animate__fadeInUp ">
+
+          <div class="hero-logo-box">
+
+            <img class="hero-text-logo" src="images/textlogo.png" alt="Anisha Garden" decoding="async">
+
+          </div>
+
+          <h1>Where every smile find a home</h1>
+
+          <!-- <p>Thoughtfully planned residences with landscaped amenities, refined interiors and practical everyday connectivity.</p> -->
+
+          <!-- <div class="d-flex flex-wrap gap-2 mt-4">
+
+            <a href="#booking" class="btn btn-brand">Book an Enquiry</a>
+
+            <a href="#floor-plan" class="btn btn-line">View Floor Plans</a>
+
+          </div> -->
+
+ 
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+
+  <main>
+
+    <section id="overview" class="leaf-section">
+
+
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Overview</div>
+
+          <h2 class="section-title">Built for  <span class="title-accent">Bigger Lives.</span></h2>
+
+          <p class="lead-copy">Anisha Garden - A perfect blend of comfort, elegance, and modern living. Crafted to make every moment feel bigger and better.</p>
+
+
+
+        </div>
+
+        <div class="row overview-row align-items-center">
+
+          <div class="col-lg-6 wow animate__animated animate__fadeInLeft">
+
+            <div class="project-overview-grid" aria-label="Project overview details">
+
+              <div class="project-overview-item">
+
+                <span>G+VII</span>
+
+                <p>Iconic Tower</p>
+
+              </div>
+
+              <div class="project-overview-item">
+
+                <span>40</span>
+
+                <p>Boutique Residences</p>
+
+              </div>
+
+              <div class="project-overview-item">
+
+                <span>2 &amp; 3</span>
+
+                <p>BHK Apartments</p>
+
+              </div>
+
+              <div class="project-overview-item">
+
+                <span>Vaastu</span>
+
+                <p>Compliant</p>
+
+              </div>
+
+            </div>
+
+            <div class="overview-icon-grid mt-4" aria-label="Project features">
+
+              <div class="overview-icon-item">
+
+                <img src="images/overview-icon-1.png" alt="" loading="lazy" decoding="async">
+
+                <p>Gated<br>Community</p>
+
+              </div>
+
+              <div class="overview-icon-item">
+
+                <img src="images/overview-icon-2.png" alt="" loading="lazy" decoding="async">
+
+                <p>Premium Lifestyle<br>Facilities</p>
+
+              </div>
+
+              <div class="overview-icon-item">
+
+                <img src="images/overview-icon-3.png" alt="" loading="lazy" decoding="async">
+
+                <p>Vaastu<br>Compliant</p>
+
+              </div>
+
+              <div class="overview-icon-item">
+
+                <img src="images/overview-icon-4.png" alt="" loading="lazy" decoding="async">
+
+                <p>Highly<br>Accessible</p>
+
+              </div>
+
+              <div class="overview-icon-item">
+
+                <img src="images/overview-icon-5.png" alt="" loading="lazy" decoding="async">
+
+                <p>Centrally<br>Located</p>
+
+              </div>
+
+              <div class="overview-icon-item">
+
+                <img src="images/overview-icon-6.png" alt="" loading="lazy" decoding="async">
+
+                <p>24 x 7 Security<br>Service</p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-6 wow animate__animated animate__fadeInRight">
+
+            <div class="image-panel">
+
+              <img src="images/over-view.jpg" alt="Anisha Garden project elevation view" loading="lazy" decoding="async">
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+<!--  New Highlights section 
+
+
+
+    <section id="highlight-slider" class="section-dark leaf-section">
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Highlights</div>
+
+          <h2 class="section-title">Limited Homes, Infinite <span class="title-accent">Signature Experiences await.</span></h2>
+
+        </div>
+
+        <div class="owl-carousel highlight-image-carousel owl-theme wow animate__animated animate__fadeInUp" aria-label="Project highlight image carousel">
+
+          <a class="highlight-image-card" href="images/highlight-1.jpg" data-fancybox="highlight-lightbox" data-caption="Beautiful Driveway from the Entrance Gate">
+
+            <img src="images/highlight-1.jpg" alt="Anisha Garden project highlight 1" loading="lazy" decoding="async">
+
+          </a>
+
+          <a class="highlight-image-card" href="images/highlight-2.jpg" data-fancybox="highlight-lightbox" data-caption="Rooftop with Multipurpose Facilities to Relax & Rejuvenate">
+
+            <img src="images/highlight-2.jpg" alt="Anisha Garden project highlight 2" loading="lazy" decoding="async">
+
+          </a>
+
+          <a class="highlight-image-card" href="images/highlight-3.jpg" data-fancybox="highlight-lightbox" data-caption="Unique Curved Balconies to Sit & Relax">
+
+            <img src="images/highlight-3.jpg" alt="Anisha Garden project highlight 3" loading="lazy" decoding="async">
+
+          </a>
+
+		  <a class="highlight-image-card" href="images/highlight-4.jpg" data-fancybox="highlight-lightbox" data-caption="3 Sides Open Home with Natural Light & Air">
+
+            <img src="images/highlight-4.jpg" alt="Anisha Garden project highlight 4" loading="lazy" decoding="async">
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section> -->
+
+
+
+
+
+<!--  Amentities section Begins -->
+
+    <section id="amenities" class=" leaf-section">
+
+      
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Amenities</div>
+
+          <h2 class="section-title">Life beyond the <span class="title-accent">Apartment Doors.</span></h2>
+
+          <p class="lead-copy">Spaces for wellness, celebration, play and quiet everyday pauses are arranged across the project.</p>
+
+        </div>
+
+        <div class="owl-carousel amenity-carousel owl-theme wow animate__animated animate__fadeInUp" aria-label="Amenity image carousel">
+
+          <a class="amenity-card" href="images/amenities/Swimming-Pool.jpg" data-fancybox="amenities-lightbox" data-caption="Swimming Pool"><img src="images/amenities/Swimming-Pool.jpg" alt="Swimming pool" loading="lazy" decoding="async"><span>Infinity Swimming Pool </span></a>
+
+          <a class="amenity-card" href="images/amenities/Kids-Play-Area-View.jpg" data-fancybox="amenities-lightbox" data-caption="Kids Play Area"><img src="images/amenities/Kids-Play-Area-View.jpg" alt="Kids play area" loading="lazy" decoding="async"><span>Roof Top Kid’s Play Area</span></a>
+
+          <a class="amenity-card" href="images/amenities/Open-Fitness-Area.jpg" data-fancybox="amenities-lightbox" data-caption="Open Fitness Area"><img src="images/amenities/Open-Fitness-Area.jpg" alt="Open fitness area" loading="lazy" decoding="async"><span>Open Fitness Area</span></a>
+
+          <a class="amenity-card" href="images/amenities/Multipurpose-Court.jpg" data-fancybox="amenities-lightbox" data-caption="Multipurpose Court"><img src="images/amenities/Multipurpose-Court.jpg" alt="Multipurpose court" loading="lazy" decoding="async"><span>Multipurpose Court</span></a>
+
+          <a class="amenity-card" href="images/amenities/COMMUNITY-HALL.jpg" data-fancybox="amenities-lightbox" data-caption="Community Hall"><img src="images/amenities/COMMUNITY-HALL.jpg" alt="Community hall" loading="lazy" decoding="async"><span>AC Community Hall</span></a>
+
+          <a class="amenity-card" href="images/amenities/Rooftop-Seating-Cabana-View.jpg" data-fancybox="amenities-lightbox" data-caption="Lift Lobby"><img src="images/amenities/Rooftop-Seating-Cabana-View.jpg" alt="Lift lobby" loading="lazy" decoding="async"><span>Rooftop Seating Cabana</span></a>
+
+		  <a class="amenity-card" href="images/amenities/Water-Fountain-View.jpg" data-fancybox="amenities-lightbox" data-caption="Lift Lobby"><img src="images/amenities/Water-Fountain-View.jpg" alt="Lift lobby" loading="lazy" decoding="async"><span>Water Fountain</span></a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section id="location" class="section-dark leaf-section">
+
+
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Location map</div>
+
+          <h2 class="section-title">Connected to <span class="title-accent">daily essentials.</span></h2>
+
+        </div>
+
+        <div class="row g-5 align-items-center">
+
+          <div class="col-lg-6 wow animate__animated animate__fadeInLeft">
+
+            <p class="lead-copy">Key everyday destinations are placed within practical driving distance from Anisha Garden.</p>
+
+
+
+            <div class="key-distance-tabs mt-4">
+
+              <h3 class="key-distance-title">Key Distances</h3>
+
+              <ul class="nav nav-pills key-distance-nav" id="keyDistanceTabs" role="tablist">
+
+                <li class="nav-item" role="presentation"><button class="nav-link active" id="distance-connectivity-tab" data-bs-toggle="pill" data-bs-target="#distance-connectivity" type="button" role="tab" aria-controls="distance-connectivity" aria-selected="true">Connectivity</button></li>
+
+                <li class="nav-item" role="presentation"><button class="nav-link" id="distance-hospitals-tab" data-bs-toggle="pill" data-bs-target="#distance-hospitals" type="button" role="tab" aria-controls="distance-hospitals" aria-selected="false">Hospitals</button></li>
+
+                <li class="nav-item" role="presentation"><button class="nav-link" id="distance-temples-tab" data-bs-toggle="pill" data-bs-target="#distance-temples" type="button" role="tab" aria-controls="distance-temples" aria-selected="false">Temples</button></li>
+
+                <li class="nav-item" role="presentation"><button class="nav-link" id="distance-schools-tab" data-bs-toggle="pill" data-bs-target="#distance-schools" type="button" role="tab" aria-controls="distance-schools" aria-selected="false">Schools</button></li>
+
+                <li class="nav-item" role="presentation"><button class="nav-link" id="distance-market-tab" data-bs-toggle="pill" data-bs-target="#distance-market" type="button" role="tab" aria-controls="distance-market" aria-selected="false">Market</button></li>
+
+                <li class="nav-item" role="presentation"><button class="nav-link" id="distance-police-tab" data-bs-toggle="pill" data-bs-target="#distance-police" type="button" role="tab" aria-controls="distance-police" aria-selected="false">Police</button></li>
+
+              </ul>
+
+
+
+              <div class="tab-content key-distance-content" id="keyDistanceTabsContent">
+
+                <div class="tab-pane fade show active" id="distance-connectivity" role="tabpanel" aria-labelledby="distance-connectivity-tab" tabindex="0">
+
+                  <div class="location-list">
+
+                    <div>Jalukbari Bus Stop <span>2.0 km</span></div>
+
+                    <div>Kamakhya Railway Station <span>2.5 km</span></div>
+
+                    <div>Guwahati Railway Station <span>8.6 km</span></div>
+
+                    <div>Lokpriya Gopinath Bordoloi International Airport <span>16 km</span></div>
+
+                  </div>
+
+                </div>
+
+                <div class="tab-pane fade" id="distance-hospitals" role="tabpanel" aria-labelledby="distance-hospitals-tab" tabindex="0">
+
+                  <div class="location-list">
+
+                    <div>Central Hospital Maligaon (NFR) <span>1.4 km</span></div>
+
+                    <div>Apollo ExcelCare <span>6.8 km</span></div>
+
+                    <div>Ayursundra Super Speciality Hospital <span>10 km</span></div>
+
+                  </div>
+
+                </div>
+
+                <div class="tab-pane fade" id="distance-temples" role="tabpanel" aria-labelledby="distance-temples-tab" tabindex="0">
+
+                  <div class="location-list">
+
+                    <div>Maa Kamakhya Temple <span>7.0 km</span></div>
+
+                  </div>
+
+                </div>
+
+                <div class="tab-pane fade" id="distance-schools" role="tabpanel" aria-labelledby="distance-schools-tab" tabindex="0">
+
+                  <div class="location-list">
+
+                    <div>Kendriya Vidyalaya <span>1.3 km</span></div>
+
+                    <div>Gauhati University <span>5.6 km</span></div>
+
+                    <div>Delhi Public School <span>10 km</span></div>
+
+                    <div>Royal Global University <span>10 km</span></div>
+
+                  </div>
+
+                </div>
+
+                <div class="tab-pane fade" id="distance-market" role="tabpanel" aria-labelledby="distance-market-tab" tabindex="0">
+
+                  <div class="location-list">
+
+                    <div>Jalukbari Shopping Mall <span>2.5 km</span></div>
+
+                    <div>Radisson Blu Hotel <span>3.3 km</span></div>
+
+                  </div>
+
+                </div>
+
+                <div class="tab-pane fade" id="distance-police" role="tabpanel" aria-labelledby="distance-police-tab" tabindex="0">
+
+                  <div class="location-list">
+
+                    <div>Jalukbari Police Station <span>3.0 km</span></div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-6 wow animate__animated animate__fadeInRight">
+
+            <a class="location-map-image" href="images/map.jpg" data-fancybox="location-map-lightbox" data-caption="Anisha Garden connectivity map" aria-label="Open Anisha Garden location map">
+
+              <img src="images/map.jpg" alt="Anisha Garden location map" loading="lazy" decoding="async">
+
+              <div class="location-map-badge">
+
+                <i class="bi bi-geo-alt-fill"></i>
+
+                <span>Anisha Garden connectivity map</span>
+
+              </div>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section id="floor-plan" class="section-soft leaf-section">
+
+
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Floor plans </div>
+
+          <h2 class="section-title">Plans that make <span class="title-accent">selection simple.</span></h2>
+
+          <p class="lead-copy">Take a detail look at our Floorplans for Your Signature Lifestyle. </p>
+
+        </div>
+
+        <ul class="nav nav-pills justify-content-center mb-4 wow animate__animated animate__fadeInUp" id="planTabs" role="tablist">
+
+          <li class="nav-item" role="presentation"><button class="nav-link active" id="master-tab" data-bs-toggle="pill" data-bs-target="#master" type="button" role="tab" aria-controls="master" aria-selected="true">Master Plan</button></li>
+
+          <li class="nav-item" role="presentation"><button class="nav-link" id="basement-tab" data-bs-toggle="pill" data-bs-target="#basement" type="button" role="tab" aria-controls="basement" aria-selected="false">Basement</button></li>
+
+          <li class="nav-item" role="presentation"><button class="nav-link" id="floor-tab" data-bs-toggle="pill" data-bs-target="#floor" type="button" role="tab" aria-controls="floor" aria-selected="false">Floor Plan</button></li>
+
+          <li class="nav-item" role="presentation"><button class="nav-link" id="roof-tab" data-bs-toggle="pill" data-bs-target="#roof" type="button" role="tab" aria-controls="roof" aria-selected="false">Roof Plan</button></li>
+
+        </ul>
+
+        <div class="tab-content wow animate__animated animate__fadeInUp" id="planTabsContent">
+
+          <div class="tab-pane fade show active" id="master" role="tabpanel" aria-labelledby="master-tab">
+
+            <a class="plan-card" href="images/master-plan-optimized.jpg" data-fancybox="floor-plan-lightbox" data-caption="Master Plan">
+
+              <img src="images/master-plan-optimized.jpg" alt="Anisha Garden master plan" loading="lazy" decoding="async">
+
+              <h3>Master Plan</h3>
+
+            </a>
+
+          </div>
+
+          <div class="tab-pane fade" id="basement" role="tabpanel" aria-labelledby="basement-tab">
+
+            <a class="plan-card" href="images/basement_optimized.jpg" data-fancybox="floor-plan-lightbox" data-caption="Basement Floor Plan">
+
+              <img src="images/basement_optimized.jpg" alt="Basement floor plan" loading="lazy" decoding="async">
+
+              <h3>Basement Floor Plan</h3>
+
+            </a>
+
+          </div>
+
+          <div class="tab-pane fade" id="floor" role="tabpanel" aria-labelledby="floor-tab">
+
+            <div class="floor-plan-compare">
+
+             
+
+              <a class="plan-card" href="images/floorplans/ODD-FLOORPLAN-web.jpg" data-fancybox="floor-plan-lightbox" data-caption="Floor Plan 2"><img src="images/floorplans/ODD-FLOORPLAN-web.jpg" alt="Floor plan 2" loading="lazy" decoding="async"><h3>Odd Floor Plans </h3></a>
+
+			   <a class="plan-card" href="images/floorplans/EVEN-FLOORPLAN-web.jpg" data-fancybox="floor-plan-lightbox" data-caption="Floor Plan 1"><img src="images/floorplans/EVEN-FLOORPLAN-web.jpg" alt="Floor plan 1" loading="lazy" decoding="async"><h3>Even Floor Plans</h3></a>
+
+            </div>
+
+          </div>
+
+          <div class="tab-pane fade" id="roof" role="tabpanel" aria-labelledby="roof-tab">
+
+            <a class="plan-card" href="images/roof-plan-optimized.jpg" data-fancybox="floor-plan-lightbox" data-caption="Roof Floor Plan">
+
+              <img src="images/roof-plan-optimized.jpg" alt="Roof floor plan" loading="lazy" decoding="async">
+
+              <h3>Roof Floor Plan</h3>
+
+            </a>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="furniture-layout-block wow animate__animated animate__fadeInUp">
+
+          <div class="furniture-layout-heading">
+
+		  <div class="section-kicker">Furniture Layouts </div>
+
+         <!--	 <span>Furniture Layouts</span> -->
+
+		     <p class="lead-copy">Isometric 3D View of Anisha Garden'sFurniture Layouts of Flat A, B, C, D and E Types. </p> 
+
+		 <!-- <h2 class="section-title">Isometric 3D View of Anisha Garden's <span class="title-accent">Furniture Layouts of Flat A, B, C, D and E Types</span></h2>
+
+          <h3>Isometric 3D View of Anisha Garden's Furniture Layouts of Flat A, B, C, D and E Types.</h3> -->
+
+          </div>
+
+          <ul class="nav nav-pills justify-content-center mb-4" id="furnitureTabs" role="tablist">
+
+            <li class="nav-item" role="presentation"><button class="nav-link active" id="furniture-odd-tab" data-bs-toggle="pill" data-bs-target="#furniture-odd" type="button" role="tab" aria-controls="furniture-odd" aria-selected="true">1st, 3rd, 5th, 7th Floor </button></li>
+
+            <li class="nav-item" role="presentation"><button class="nav-link" id="furniture-even-tab" data-bs-toggle="pill" data-bs-target="#furniture-even" type="button" role="tab" aria-controls="furniture-even" aria-selected="false">2nd, 4th, 6th, 8th Floor </button></li>
+
+          </ul>
+
+          <div class="tab-content" id="furnitureTabsContent">
+
+            <div class="tab-pane fade show active" id="furniture-odd" role="tabpanel" aria-labelledby="furniture-odd-tab">
+
+              <div class="owl-carousel plan-carousel owl-theme">
+
+                <a class="plan-card" href="images/FLAT-A.jpg" data-fancybox="odd-furniture-layouts" data-caption="Odd Floor - Flat A"><img src="images/FLAT-A.jpg" alt="Odd floor flat A furniture layout" loading="lazy" decoding="async"><h3>Flat A</h3></a>
+
+                <a class="plan-card" href="images/FLAT-B.jpg" data-fancybox="odd-furniture-layouts" data-caption="Odd Floor - Flat B"><img src="images/FLAT-B.jpg" alt="Odd floor flat B furniture layout" loading="lazy" decoding="async"><h3>Flat B</h3></a>
+
+                <a class="plan-card" href="images/FLAT-C.jpg" data-fancybox="odd-furniture-layouts" data-caption="Odd Floor - Flat C"><img src="images/FLAT-C.jpg" alt="Odd floor flat C furniture layout" loading="lazy" decoding="async"><h3>Flat C</h3></a>
+
+                <a class="plan-card" href="images/FLAT-D.jpg" data-fancybox="odd-furniture-layouts" data-caption="Odd Floor - Flat D"><img src="images/FLAT-D.jpg" alt="Odd floor flat D furniture layout" loading="lazy" decoding="async"><h3>Flat D</h3></a>
+
+                <a class="plan-card" href="images/FLAT-E.jpg" data-fancybox="odd-furniture-layouts" data-caption="Odd Floor - Flat E"><img src="images/FLAT-E.jpg" alt="Odd floor flat E furniture layout" loading="lazy" decoding="async"><h3>Flat E</h3></a>
+
+              </div>
+
+            </div>
+
+            <div class="tab-pane fade" id="furniture-even" role="tabpanel" aria-labelledby="furniture-even-tab">
+
+              <div class="owl-carousel plan-carousel owl-theme">
+
+                <a class="plan-card" href="images/EVEN-FLAT-A.jpg" data-fancybox="even-furniture-layouts" data-caption="Even Floor - Flat A"><img src="images/EVEN-FLAT-A.jpg" alt="Even floor flat A furniture layout" loading="lazy" decoding="async"><h3>Flat A</h3></a>
+
+                <a class="plan-card" href="images/EVEN-FLAT-B.jpg" data-fancybox="even-furniture-layouts" data-caption="Even Floor - Flat B"><img src="images/EVEN-FLAT-B.jpg" alt="Even floor flat B furniture layout" loading="lazy" decoding="async"><h3>Flat B</h3></a>
+
+                <a class="plan-card" href="images/EVEN-FLAT-C.jpg" data-fancybox="even-furniture-layouts" data-caption="Even Floor - Flat C"><img src="images/EVEN-FLAT-C.jpg" alt="Even floor flat C furniture layout" loading="lazy" decoding="async"><h3>Flat C</h3></a>
+
+                <a class="plan-card" href="images/EVEN-FLAT-D.jpg" data-fancybox="even-furniture-layouts" data-caption="Even Floor - Flat D"><img src="images/EVEN-FLAT-D.jpg" alt="Even floor flat D furniture layout" loading="lazy" decoding="async"><h3>Flat D</h3></a>
+
+                <a class="plan-card" href="images/EVEN-FLAT-E.jpg" data-fancybox="even-furniture-layouts" data-caption="Even Floor - Flat E"><img src="images/EVEN-FLAT-E.jpg" alt="Even floor flat E furniture layout" loading="lazy" decoding="async"><h3>Flat E</h3></a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section id="specification" class="section-dark leaf-section">
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Specification</div>
+
+          <h2 class="section-title">Built with State of the Art <span class="title-accent">Finishing Standards.</span></h2>
+
+        <!--	  <p class="lead-copy">Replace these points with final approved specification text from the brochure before publishing.</p>-->
+
+        </div>
+
+        <div class="spec-grid wow animate__animated animate__fadeInUp">
+
+          <div class="info-card"><span class="icon-box"><i class="bi bi-columns-gap"></i></span><h3>Structure</h3><p>RCC Composite Structure with Brick Masonry Cement Plastering and POP Finish.</p></div>
+
+          <div class="info-card"><span class="icon-box"><i class="bi bi-square"></i></span><h3>Flooring</h3>
+
+		<!--  <p>Vitrified Tiles / Marble Flooring in Living / Dining & All Bedrooms <br> Ceramic Tiles in Toilets & Balcony <br> Ceramic Pavers in Drive Way & Porch Granite Stairs.</p> -->
+
+		  
+
+		  <ul class="specification-points">
+
+               <li>Vitrified Tiles / Marble Flooring in Living / Dining & All Bedrooms </li>
+
+               <li>Ceramic Tiles in Toilets & Balcony</li>
+
+               <li>Ceramic Pavers in Drive Way & Porch Granite Stairs.</li>
+
+         </ul>
+
+      </div>
+
+		 
+
+          <div class="info-card"><span class="icon-box"><i class="bi bi-paint-bucket"></i></i></span><h3>Paint</h3><p>Quality Putty for Internal Walls & Weather Coat Paint for External Front Wall.</p></div>
+
+          <div class="info-card"><span class="icon-box"><i class="bi bi-droplet"></i></span><h3>Toilets</h3><p>Anti-skid floor tiles, Ceramic Tiles on Walls up to 7 ft Height.</p></div>
+
+          <div class="info-card"><span class="icon-box"><i class="bi bi-door-open"></i></span><h3>Doors & Windows & Wooden Work</h3>
+
+		   
+
+		  <ul class="specification-points">
+
+               <li>Wooden Frames with Wooden Flush Doors </li>
+
+               <li>Wooden / Anodized Aluminium Frames.</li>
+
+         </ul>
+
+		 
+
+		 </div>
+
+		 
+
+          <div class="info-card"><span class="icon-box"><i class="bi bi-lightning-charge"></i></span><h3>Electrical</h3>
+
+		  	  
+
+			   
+
+		  <ul class="specification-points">
+
+               <li>Modular Switches & Concealed Conduits with Fire Retardant Copper Wires, </li>
+
+               <li>Suitable Points for Power& Lighting</li>
+
+               <li>Segregated Power & Lighting Circuits, Provision for Split AC in all Bedrooms & Living Area.</li>
+
+			   <li>TV Points in Master Bedrooms & Living Cum Drawing.</li> 
+
+         </ul>
+
+			  
+
+		<!--  <p>Modular Switches & Concealed Conduits with Fire Retardant Copper Wires, <br> Suitable Points for Power& Lighting<br>Segregated Power & Lighting Circuits, Provision for Split AC in all Bedrooms & Living Area <br> TV Points in Master Bedrooms & Living Cum Drawing.</p> -->
+
+		  
+
+		  </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section id="gallery" class="leaf-section">
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Gallery</div>
+
+          <h2 class="section-title">Project <span class="title-accent">Gallery</span></h2>
+
+          <p class="lead-copy">Get a Glimpse of Anisha Garden Exterior & Interior views </p>
+
+        </div>
+
+        <ul class="nav nav-pills justify-content-center mb-4 wow animate__animated animate__fadeInUp" id="galleryTabs" role="tablist">
+
+          <li class="nav-item" role="presentation"><button class="nav-link active" id="gallery-exterior-tab" data-bs-toggle="pill" data-bs-target="#gallery-exterior" type="button" role="tab" aria-controls="gallery-exterior" aria-selected="true">Exterior View</button></li>
+
+          <li class="nav-item" role="presentation"><button class="nav-link" id="gallery-interior-tab" data-bs-toggle="pill" data-bs-target="#gallery-interior" type="button" role="tab" aria-controls="gallery-interior" aria-selected="false">Interior View</button></li>
+
+          <!-- <li class="nav-item" role="presentation"><button class="nav-link" id="gallery-amenities-tab" data-bs-toggle="pill" data-bs-target="#gallery-amenities" type="button" role="tab" aria-controls="gallery-amenities" aria-selected="false">Amenities View</button></li> -->
+
+        </ul>
+
+        <div class="tab-content gallery-tab-content wow animate__animated animate__fadeInUp" id="galleryTabsContent">
+
+          <div class="tab-pane fade show active" id="gallery-exterior" role="tabpanel" aria-labelledby="gallery-exterior-tab">
+
+            <div class="owl-carousel gallery-carousel owl-theme" aria-label="Exterior gallery carousel">
+
+             <!-- <a class="gallery-card" href="images/SITE_BRANDING_3.webp" data-fancybox="project-exterior-lightbox" data-caption="Anisha Garden Brand Banner"><img src="images/SITE_BRANDING_3.webp" alt="Anisha Garden branded project banner" loading="lazy" decoding="async"><span>Brand Banner</span></a>
+
+              <a class="gallery-card" href="images/SITE_BRANDING_1.webp" data-fancybox="project-exterior-lightbox" data-caption="Anisha Garden Lifestyle Banner"><img src="images/SITE_BRANDING_1.webp" alt="Anisha Garden lifestyle brand banner" loading="lazy" decoding="async"><span>Lifestyle Banner</span></a> -->
+
+              <a class="gallery-card" href="images/Bird_s_Eye_View_.webp" data-fancybox="project-exterior-lightbox" data-caption="Bird's Eye View"><img src="images/Bird_s_Eye_View_.webp" alt="Bird eye view" loading="lazy" decoding="async"><span>Bird's Eye View</span></a>
+
+              <a class="gallery-card" href="images/Elevation%20Day%20View%20Opt2.webp" data-fancybox="project-exterior-lightbox" data-caption="Elevation Day View"><img src="images/Elevation%20Day%20View%20Opt2.webp" alt="Elevation day view" loading="lazy" decoding="async"><span>Elevation Day View</span></a>
+
+              <a class="gallery-card" href="images/Bird_s_Eye_View_night.webp" data-fancybox="project-exterior-lightbox" data-caption="Bird's Eye Night View"><img src="images/Bird_s_Eye_View_night.webp" alt="Bird eye night view" loading="lazy" decoding="async"><span>Bird's Eye Night View</span></a>
+
+			  <a class="gallery-card" href="images/exterior/DRIVEWAY-CUM-ELEVATION.jpg" data-fancybox="project-exterior-lightbox" data-caption="Driveway cum Elevation View"><img src="images/exterior/DRIVEWAY-CUM-ELEVATION.jpg" alt="Driveway cum elevation view" loading="lazy" decoding="async"><span>Driveway cum Elevation</span></a>
+
+              <a class="gallery-card" href="images/exterior/Basement-parking-view.jpg" data-fancybox="project-exterior-lightbox" data-caption="Basement Parking"><img src="images/exterior/Basement-parking-view.jpg" alt="Basement parking view" loading="lazy" decoding="async"><span>Basement Parking</span></a>
+
+			  
+
+			  <a class="gallery-card" href="images/exterior/DYNAMIC-VIEW.jpg" data-fancybox="project-exterior-lightbox" data-caption="Dynamic Day View"><img src="images/exterior/DYNAMIC-VIEW.jpg" alt="DYNAMIC VIEW" loading="lazy" decoding="async"><span>Dynamic Day View</span></a>
+
+			  <a class="gallery-card" href="images/exterior/BALCONY-VIEW.jpg" data-fancybox="project-exterior-lightbox" data-caption="Balcony Night View"><img src="images/exterior/BALCONY-VIEW.jpg" alt="Balcony Night View" loading="lazy" decoding="async"><span>Balcony Night View </span></a>
+
+			  
+
+			  <a class="gallery-card" href="images/exterior/Water-Fountain.jpg" data-fancybox="project-exterior-lightbox" data-caption="Water Fountain on Driveway"><img src="images/exterior/Water-Fountain.jpg" alt="Water Fountain on Driveway" loading="lazy" decoding="async"><span>Water Fountain on Driveway</span></a>
+
+			  <a class="gallery-card" href="images/exterior/Temple-view.jpg" data-fancybox="project-exterior-lightbox" data-caption="Temple View"><img src="images/exterior/Temple-view.jpg" alt="Temple View" loading="lazy" decoding="async"><span>Temple View</span></a>
+
+            </div>
+
+          </div>
+
+		  
+
+		  <!-- Interior Tab view slider. -->
+
+		  
+
+          <div class="tab-pane fade" id="gallery-interior" role="tabpanel" aria-labelledby="gallery-interior-tab">
+
+            <div class="owl-carousel gallery-carousel owl-theme" aria-label="Interior gallery carousel">
+
+              
+
+              <a class="gallery-card" href="images/interior/COMMUNITY-HALL.jpg" data-fancybox="project-interior-lightbox" data-caption="Living & Dining View 2"><img src="images/interior/COMMUNITY-HALL.jpg" alt="Living dining view 2" loading="lazy" decoding="async"><span>Community Hall</span></a>
+
+			  <a class="gallery-card" href="images/interior/LIFT-LOBBY.jpg" data-fancybox="project-interior-lightbox" data-caption="Living & Dining View 1"><img src="images/interior/LIFT-LOBBY.jpg" alt="Living dining view 1" loading="lazy" decoding="async"><span>Lift Lobby</span></a>
+
+			  <a class="gallery-card" href="images/interior/LIVING-DINING-VIEW.jpg" data-fancybox="project-interior-lightbox" data-caption="Living & Dining View 1"><img src="images/interior/LIVING-DINING-VIEW.jpg" alt="Living dining view 1" loading="lazy" decoding="async"><span>Living & Dining 1</span></a>
+
+              <a class="gallery-card" href="images/interior/BEDROOM.jpg" data-fancybox="project-interior-lightbox" data-caption="Bedroom"><img src="images/interior/BEDROOM.jpg" alt="Bedroom view" loading="lazy" decoding="async"><span>Bedroom</span></a>
+
+			   <a class="gallery-card" href="images/interior/Master-Bedroom.jpg" data-fancybox="project-interior-lightbox" data-caption="Bedroom"><img src="images/interior/Master-Bedroom.jpg" alt="Bedroom view" loading="lazy" decoding="async"><span>Master Bedroom</span></a>
+
+              <a class="gallery-card" href="images/interior/KIDS-BEDROOM.jpg" data-fancybox="project-interior-lightbox" data-caption="Kids Room"><img src="images/interior/KIDS-BEDROOM.jpg" alt="Kids room view" loading="lazy" decoding="async"><span>Kids Room</span></a>
+
+              <a class="gallery-card" href="images/interior/KITCHEN.jpg" data-fancybox="project-interior-lightbox" data-caption="Kitchen"><img src="images/interior/KITCHEN.jpg" alt="Kitchen view" loading="lazy" decoding="async"><span>Kitchen</span></a>
+
+              <a class="gallery-card" href="images/interior/TOILET.jpg" data-fancybox="project-interior-lightbox" data-caption="Toilet"><img src="images/interior/TOILET.jpg" alt="Toilet view" loading="lazy" decoding="async"><span>Toilet</span></a>
+
+            </div>
+
+          </div>
+
+          <div class="tab-pane fade" id="gallery-amenities" role="tabpanel" aria-labelledby="gallery-amenities-tab">
+
+            <div class="owl-carousel gallery-carousel owl-theme" aria-label="Amenities gallery carousel">
+
+              <a class="gallery-card" href="images/Swimming%20Pool.webp" data-fancybox="project-amenities-lightbox" data-caption="Swimming Pool"><img src="images/Swimming%20Pool.webp" alt="Swimming pool" loading="lazy" decoding="async"><span>Swimming Pool</span></a>
+
+              <a class="gallery-card" href="images/Kid_s%20Play%20Area%20View.webp" data-fancybox="project-amenities-lightbox" data-caption="Kids Play Area"><img src="images/Kid_s%20Play%20Area%20View.webp" alt="Kids play area" loading="lazy" decoding="async"><span>Kids Play Area</span></a>
+
+              <a class="gallery-card" href="images/Open%20Fitness%20Area.webp" data-fancybox="project-amenities-lightbox" data-caption="Open Fitness Area"><img src="images/Open%20Fitness%20Area.webp" alt="Open fitness area" loading="lazy" decoding="async"><span>Open Fitness Area</span></a>
+
+              <a class="gallery-card" href="images/Multipurpose%20Court.webp" data-fancybox="project-amenities-lightbox" data-caption="Multipurpose Court"><img src="images/Multipurpose%20Court.webp" alt="Multipurpose court" loading="lazy" decoding="async"><span>Multipurpose Court</span></a>
+
+              <a class="gallery-card" href="images/COMMUNITY_HALL__.webp" data-fancybox="project-amenities-lightbox" data-caption="Community Hall"><img src="images/COMMUNITY_HALL__.webp" alt="Community hall" loading="lazy" decoding="async"><span>Community Hall</span></a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section id="booking" class="section-dark leaf-section">
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Booking enquiry form</div>
+
+          <h2 class="section-title">Request a <span class="title-accent">call back.</span></h2>
+
+          <p class="lead-copy">Use this form for booking enquiries, site visit requests and brochure callbacks.</p>
+
+        </div>
+
+        <div class="row g-5">
+
+          <div class="col-lg-5 wow animate__animated animate__fadeInLeft">
+
+            <div class="booking-contact-grid">
+
+              <a class="booking-contact-card" href="tel:+91 8134038492" aria-label="Call Anisha Garden sales">
+
+                <span class="icon-box"><i class="bi bi-telephone"></i></span>
+
+                <div>
+
+                  <h3>Phone</h3>
+
+                  <p>+91 81340 38492</p>
+
+                </div>
+
+              </a>
+
+              <a class="booking-contact-card" href="mailto:sales@anishagarden.com" aria-label="Email Anisha Garden sales">
+
+                <span class="icon-box"><i class="bi bi-envelope"></i></span>
+
+                <div>
+
+                  <h3>Email</h3>
+
+                  <p>sales@anishagarden.com</p>
+
+                </div>
+
+              </a>
+
+              <a class="booking-contact-card" href="#location" aria-label="View Anisha Garden address on location map">
+
+                <span class="icon-box"><i class="bi bi-geo-alt"></i></span>
+
+                <div>
+
+                  <h3>Address</h3>
+
+                  <p>Trisha Lifestyle, Bokul Nagar, Bokul Path, Gotanagar, Jalukbari, Guwahati, Assam - 781011</p>
+
+                </div>
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-7 wow animate__animated animate__fadeInRight">
+
+            <form class="enquiry-box" action="thank-you.html" method="get" aria-label="Booking enquiry form">
+              <div class="row g-3">
+
+                <div class="col-md-6">
+
+                  <label class="form-label" for="name">Name</label>
+
+                  <input class="form-control" id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+
+                </div>
+
+                <div class="col-md-6">
+
+                  <label class="form-label" for="phone">Phone</label>
+
+                  <input class="form-control" id="phone" name="phone" type="tel" placeholder="+91" autocomplete="tel" inputmode="tel" required>
+
+                </div>
+
+                <div class="col-md-6">
+
+                  <label class="form-label" for="email">Email</label>
+
+                  <input class="form-control" id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email">
+
+                </div>
+
+                <div class="col-md-6">
+
+                  <label class="form-label" for="interest">Interested in</label>
+
+                  <select class="form-select" id="interest" name="interest">
+
+                    <option>2 BHK</option>
+
+                    <option>3 BHK</option>
+
+                    <option>Site Visit</option>
+
+                  </select>
+
+                </div>
+
+                <div class="col-12">
+
+                  <label class="form-label" for="message">Message</label>
+
+                  <textarea class="form-control" id="message" name="message" rows="4" placeholder="Preferred date, budget or questions" aria-describedby="messageHelp"></textarea>
+
+                  <small id="messageHelp" class="form-text">Share your preferred visit date or apartment requirement.</small>
+
+                </div>
+
+                <div class="col-12">
+
+                  <button class="btn btn-brand w-100" type="submit">Submit Enquiry</button>
+
+                </div>
+
+              </div>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section id="application-form" class="application-form-section leaf-section">
+
+      <div class="container">
+
+        <div class="application-form-link wow animate__animated animate__fadeInUp">
+
+          <div class="application-form-copy">
+
+            <!-- <div class="section-kicker">Application form</div> -->
+
+            <h2 class="section-title">Download the <span class="title-accent">Application Form</span></h2>
+
+            <p class="lead-copy">Get the official Anisha Garden application form in PDF format.</p>
+
+          </div>
+
+          <a class="btn btn-brand" href="images/Anisha%20Garden%20Application%20Form.pdf" target="_blank" rel="noopener">
+
+            <i class="bi bi-file-earmark-arrow-down me-2"></i>Download Form
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section id="developer" class="leaf-section">
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Developer info</div>
+
+          <h2 class="section-title">People behind <span class="title-accent">Anisha Garden.</span></h2>
+
+          <p class="lead-copy">Add the approved developer profile, group credentials, completed project count, RERA details, architect details and legal disclaimers here.</p>
+
+        </div>
+
+        <div class="row g-5 align-items-center">
+
+          <div class="col-lg-6 wow animate__animated animate__fadeInLeft">
+            <div class="developer-brand-box">
+              <img src="images/anisha_real_estate_png.png" alt="Anisha Real Estate" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="col-lg-6 wow animate__animated animate__fadeInRight">
+
+            <div class="developer-mark">
+
+              <p class="mb-0">Developer details will appear here after final approval.</p>
+
+            </div>
+
+            <div class="highlight-grid mt-4">
+
+              <div class="info-card">
+
+                <span class="icon-box"><i class="bi bi-gem"></i></span>
+
+                <div class="highlight-content">
+
+                  <h3>Quality</h3>
+
+                  <p>Focused planning and finish selection.</p>
+
+                </div>
+
+              </div>
+
+              <div class="info-card">
+
+                <span class="icon-box"><i class="bi bi-shield-check"></i></span>
+
+                <div class="highlight-content">
+
+                  <h3>Trust</h3>
+
+                  <p>Transparent project communication.</p>
+
+                </div>
+
+              </div>
+
+              <div class="info-card">
+
+                <span class="icon-box"><i class="bi bi-people"></i></span>
+
+                <div class="highlight-content">
+
+                  <h3>Support</h3>
+
+                  <p>Dedicated sales and handover assistance.</p>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section id="contact" class="contact-section leaf-section">
+
+ 
+
+      <div class="container">
+
+        <div class="section-heading wow animate__animated animate__fadeInUp">
+
+          <div class="section-kicker">Contact us + google map</div>
+
+          <h2 class="section-title">Visit the <span class="title-accent">project site.</span></h2>
+
+          <p class="lead-copy contact-copy">Book a site visit, request updated availability, or connect with the sales team for floor plan assistance.</p>
+
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+
+          <div class="col-lg-5 wow animate__animated animate__fadeInLeft">
+
+            <div class="contact-card">
+
+              <span class="contact-icon"><i class="bi bi-geo-alt"></i></span>
+
+              <div>
+
+                <h3>Site address</h3>
+
+                <p>Anisha Garden, Hatigupta Road, B G Colony, Gotanagar, Maligaon, Kamrup Metro, Guwahati, Assam - 781011,
+
+                   Landmark - Aditya Ram Kumar Path</p>
+
+              </div>
+
+            </div>
+
+            <div class="contact-card">
+
+              <span class="contact-icon"><i class="bi bi-telephone"></i></span>
+
+              <div>
+
+                <h3>Contact</h3>
+
+                <p>+91 81340 38492<br>sales@anishagarden.com</p>
+
+              </div>
+
+            </div>
+
+            <div class="contact-card">
+
+              <span class="contact-icon"><i class="bi bi-clock"></i></span>
+
+              <div>
+
+                <h3>Office hours</h3>
+
+                <p>10:00 AM to 7:00 PM, all days by appointment.</p>
+
+              </div>
+
+            </div>
+
+            <a class="btn btn-brand contact-btn" href="#booking"><i class="bi bi-calendar2-check me-2"></i>Schedule Site Visit</a>
+
+          </div>
+
+          <div class="col-lg-7 wow animate__animated animate__fadeInRight">
+
+            <div class="map-card">
+
+			  
+
+			  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3581.492656386593!2d91.68035450926381!3d26.14808024931477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375a5b00492bc131%3A0xe3d529607c2500b8!2sB%20G%20Colony%20Maligaon!5e0!3m2!1sen!2sin!4v1787816621336!5m2!1sen!2sin" 
+
+width="800" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+			
+
+             <!-- <iframe class="map-frame" title="Contact map" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=Anisha%20Garden&output=embed"></iframe> -->
+
+              <div class="map-overlay">
+
+                <span><i class="bi bi-signpost-2"></i></span>
+
+                <div>
+
+                  <strong>Anisha Garden</strong>
+
+                  <small>Google map location preview</small>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <div class="modal fade enquiry-modal" id="enquiryModal" tabindex="-1" aria-labelledby="enquiryModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+      <div class="modal-content">
+
+        <div class="modal-header">
+
+          <div>
+
+            <span class="modal-kicker">Booking enquiry</span>
+
+            <h2 class="modal-title" id="enquiryModalLabel">Request a call back</h2>
+
+          </div>
+
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        </div>
+
+        <div class="modal-body">
+
+          <form class="enquiry-box enquiry-box-modal" action="thank-you.html" method="get" aria-label="Popup booking enquiry form">
+            <div class="row g-3">
+
+              <div class="col-md-6">
+
+                <label class="form-label" for="popup-name">Name</label>
+
+                <input class="form-control" id="popup-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+
+              </div>
+
+              <div class="col-md-6">
+
+                <label class="form-label" for="popup-phone">Phone</label>
+
+                <input class="form-control" id="popup-phone" name="phone" type="tel" placeholder="+91" autocomplete="tel" inputmode="tel" required>
+
+              </div>
+
+              <div class="col-md-6">
+
+                <label class="form-label" for="popup-email">Email</label>
+
+                <input class="form-control" id="popup-email" name="email" type="email" placeholder="name@example.com" autocomplete="email">
+
+              </div>
+
+              <div class="col-md-6">
+
+                <label class="form-label" for="popup-interest">Interested in</label>
+
+                <select class="form-select" id="popup-interest" name="interest">
+
+                  <option>2 BHK</option>
+
+                  <option>3 BHK</option>
+
+                  <option>Site Visit</option>
+
+                </select>
+
+              </div>
+
+              <div class="col-12">
+
+                <label class="form-label" for="popup-message">Message</label>
+
+                <textarea class="form-control" id="popup-message" name="message" rows="3" placeholder="Preferred date, budget or questions"></textarea>
+
+              </div>
+
+              <div class="col-12">
+
+                <button class="btn btn-brand w-100" type="submit">Submit Enquiry</button>
+
+              </div>
+
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <footer>
+
+    <div class="container">
+
+      <div class="row g-4">
+
+        <div class="col-lg-4">
+
+          <img class="footer-logo mb-3" src="images/logo-text.png" alt="Anisha Garden logo" loading="lazy" decoding="async">
+
+          <p>Anisha Garden - A perfect blend of comfort, elegance, and modern living. Crafted to make every moment feel bigger and better with lifestyle amenities and connected living.</p>
+
+        </div>
+
+        <div class="col-sm-6 col-lg-2 d-grid gap-2">
+
+          <h3 class="h6 text-white mb-3">Quick Links</h3>
+
+
+
+              <a href="#overview">Overview</a>
+
+              <a href="#amenities">Amenities</a>
+
+              <a href="#location">Location</a>
+
+              <a href="#floor-plan">Floor Plan</a>
+
+
+
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+
+          <div class="footer-social" aria-label="Social links">
+
+            <h3 class="h6 text-white mb-3">Social Links</h3>
+
+            <a href="#" aria-label="Anisha Garden on Facebook"><i class="bi bi-facebook"></i><span>Facebook</span></a>
+
+            <a href="#" aria-label="Anisha Garden on Instagram"><i class="bi bi-instagram"></i><span>Instagram</span></a>
+
+            <a href="#" aria-label="Anisha Garden on YouTube"><i class="bi bi-youtube"></i><span>YouTube</span></a>
+
+            <a href="#" aria-label="Anisha Garden on LinkedIn"><i class="bi bi-linkedin"></i><span>LinkedIn</span></a>
+
+          </div>
+
+          </div>
+
+        <div class="col-sm-6 col-lg-3">
+
+          <h3 class="h6 text-white mb-3">Enquiry</h3>
+
+          <p class="footer-contact-line mb-2"><i class="bi bi-telephone-fill"></i><span>+91 81340 38492</span></p>
+
+          <p class="footer-contact-line mb-2"><i class="bi bi-envelope-fill"></i><span>sales@anishagarden.com</span></p>
+
+    <!--  <a class="btn btn-brand mt-2" href="#booking">Enquire Now</a> -->
+
+
+
+        </div>
+
+      </div>
+
+      <hr class="border-secondary my-4">
+
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small">
+
+        <span>Copyright 2026 Anisha Garden. All rights reserved.</span>
+
+        <!-- <span>Disclaimer: Images and details are indicative and subject to final approval.</span> -->
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
+

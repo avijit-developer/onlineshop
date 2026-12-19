@@ -68,6 +68,15 @@ const normalizeDate = (value) => {
   return Number.isNaN(date.getTime()) ? null : date;
 };
 
+const formatDateOnly = (date) => {
+  const normalized = normalizeDate(date);
+  if (!normalized) return '';
+  const year = normalized.getFullYear();
+  const month = String(normalized.getMonth() + 1).padStart(2, '0');
+  const day = String(normalized.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+};
+
 const getDateParts = (date) => {
   const normalized = normalizeDate(date) || new Date();
   return {
@@ -241,11 +250,15 @@ const DriverOrderDetails = ({ navigation, route }) => {
         Alert.alert('Validation', 'Please enter a valid future date.');
         return;
       }
+      let finalDate = payloadDate;
       if (payloadDate < tomorrowStart) {
-        Alert.alert('Validation', 'Reschedule date must be tomorrow or later.');
-        return;
+        console.warn('[driver] reschedule date was before tomorrow, clamping to tomorrow');
+        finalDate = tomorrowStart;
+        setDraftRescheduleDate(finalDate);
+        setRescheduleDate(finalDate);
+      } else {
+        setRescheduleDate(finalDate);
       }
-      setRescheduleDate(payloadDate);
       setRescheduleSubmitting(true);
       rescheduleInFlight.current = true;
       const token = await AsyncStorage.getItem('driverAuthToken');
@@ -255,7 +268,7 @@ const DriverOrderDetails = ({ navigation, route }) => {
           'Content-Type': 'application/json',
           Authorization: token ? `Bearer ${token}` : ''
         },
-        body: JSON.stringify({ rescheduleDate: payloadDate.toISOString() })
+        body: JSON.stringify({ rescheduleDate: formatDateOnly(finalDate) })
       });
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json?.success) throw new Error(json?.message || 'Failed to reschedule order');
